@@ -1,0 +1,11 @@
+Model Information:
+* title:	Luxury dinning table set
+* source:	https://sketchfab.com/3d-models/luxury-dinning-table-set-4d8bcd0eb5114585bdbcef7e4929b8c3
+* author:	IrisProcess (https://sketchfab.com/IrisProcess)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Luxury dinning table set" (https://sketchfab.com/3d-models/luxury-dinning-table-set-4d8bcd0eb5114585bdbcef7e4929b8c3) by IrisProcess (https://sketchfab.com/IrisProcess) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)

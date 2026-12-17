@@ -1,0 +1,154 @@
+fileFormatVersion: 2
+guid: f297ceb6a5a00764280a41e0b8541182
+ScriptedImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 2
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 11500000, guid: 715df9372183c47e389bb6e19fbc3b52, type: 3}
+  editorImportSettings:
+    generateSecondaryUVSet: 0
+  importSettings:
+    nodeNameMethod: 1
+    animationMethod: 2
+    generateMipMaps: 1
+    texturesReadable: 0
+    defaultMinFilterMode: 9729
+    defaultMagFilterMode: 9729
+    anisotropicFilterLevel: 1
+  instantiationSettings:
+    mask: -1
+    layer: 0
+    skinUpdateWhenOffscreen: 1
+    lightIntensityFactor: 1
+    sceneObjectCreation: 2
+  assetDependencies:
+  - type: 0
+    originalUri: Assets\Prefabs\luxury_dinning_table_set\scene.bin
+    assetPath: Assets\Prefabs\luxury_dinning_table_set\scene.bin
+  - type: 1
+    originalUri: Assets\Prefabs\luxury_dinning_table_set\textures\tissu_fonce_baseColor.png
+    assetPath: Assets\Prefabs\luxury_dinning_table_set\textures\tissu_fonce_baseColor.png
+  - type: 1
+    originalUri: Assets\Prefabs\luxury_dinning_table_set\textures\tissu_fonce_metallicRoughness.png
+    assetPath: Assets\Prefabs\luxury_dinning_table_set\textures\tissu_fonce_metallicRoughness.png
+  - type: 1
+    originalUri: Assets\Prefabs\luxury_dinning_table_set\textures\tissu_fonce_normal.png
+    assetPath: Assets\Prefabs\luxury_dinning_table_set\textures\tissu_fonce_normal.png
+  - type: 1
+    originalUri: Assets\Prefabs\luxury_dinning_table_set\textures\tissu_clair_baseColor.png
+    assetPath: Assets\Prefabs\luxury_dinning_table_set\textures\tissu_clair_baseColor.png
+  - type: 1
+    originalUri: Assets\Prefabs\luxury_dinning_table_set\textures\tissu_clair_metallicRoughness.png
+    assetPath: Assets\Prefabs\luxury_dinning_table_set\textures\tissu_clair_metallicRoughness.png
+  - type: 1
+    originalUri: Assets\Prefabs\luxury_dinning_table_set\textures\tissu_clair_normal.png
+    assetPath: Assets\Prefabs\luxury_dinning_table_set\textures\tissu_clair_normal.png
+  - type: 1
+    originalUri: Assets\Prefabs\luxury_dinning_table_set\textures\table_or_baseColor.png
+    assetPath: Assets\Prefabs\luxury_dinning_table_set\textures\table_or_baseColor.png
+  - type: 1
+    originalUri: Assets\Prefabs\luxury_dinning_table_set\textures\table_or_metallicRoughness.png
+    assetPath: Assets\Prefabs\luxury_dinning_table_set\textures\table_or_metallicRoughness.png
+  - type: 1
+    originalUri: Assets\Prefabs\luxury_dinning_table_set\textures\table_or_normal.png
+    assetPath: Assets\Prefabs\luxury_dinning_table_set\textures\table_or_normal.png
+  - type: 1
+    originalUri: Assets\Prefabs\luxury_dinning_table_set\textures\table_marbre_baseColor.png
+    assetPath: Assets\Prefabs\luxury_dinning_table_set\textures\table_marbre_baseColor.png
+  - type: 1
+    originalUri: Assets\Prefabs\luxury_dinning_table_set\textures\table_marbre_metallicRoughness.png
+    assetPath: Assets\Prefabs\luxury_dinning_table_set\textures\table_marbre_metallicRoughness.png
+  - type: 1
+    originalUri: Assets\Prefabs\luxury_dinning_table_set\textures\table_marbre_normal.png
+    assetPath: Assets\Prefabs\luxury_dinning_table_set\textures\table_marbre_normal.png
+  - type: 1
+    originalUri: Assets\Prefabs\luxury_dinning_table_set\textures\siege_tissu_baseColor.png
+    assetPath: Assets\Prefabs\luxury_dinning_table_set\textures\siege_tissu_baseColor.png
+  - type: 1
+    originalUri: Assets\Prefabs\luxury_dinning_table_set\textures\siege_tissu_metallicRoughness.png
+    assetPath: Assets\Prefabs\luxury_dinning_table_set\textures\siege_tissu_metallicRoughness.png
+  - type: 1
+    originalUri: Assets\Prefabs\luxury_dinning_table_set\textures\siege_tissu_normal.png
+    assetPath: Assets\Prefabs\luxury_dinning_table_set\textures\siege_tissu_normal.png
+  - type: 1
+    originalUri: Assets\Prefabs\luxury_dinning_table_set\textures\siege_or_baseColor.png
+    assetPath: Assets\Prefabs\luxury_dinning_table_set\textures\siege_or_baseColor.png
+  - type: 1
+    originalUri: Assets\Prefabs\luxury_dinning_table_set\textures\siege_or_metallicRoughness.png
+    assetPath: Assets\Prefabs\luxury_dinning_table_set\textures\siege_or_metallicRoughness.png
+  - type: 1
+    originalUri: Assets\Prefabs\luxury_dinning_table_set\textures\siege_or_normal.png
+    assetPath: Assets\Prefabs\luxury_dinning_table_set\textures\siege_or_normal.png
+  - type: 1
+    originalUri: Assets\Prefabs\luxury_dinning_table_set\textures\assise_or_baseColor.png
+    assetPath: Assets\Prefabs\luxury_dinning_table_set\textures\assise_or_baseColor.png
+  - type: 1
+    originalUri: Assets\Prefabs\luxury_dinning_table_set\textures\assise_or_metallicRoughness.png
+    assetPath: Assets\Prefabs\luxury_dinning_table_set\textures\assise_or_metallicRoughness.png
+  - type: 1
+    originalUri: Assets\Prefabs\luxury_dinning_table_set\textures\assise_or_normal.png
+    assetPath: Assets\Prefabs\luxury_dinning_table_set\textures\assise_or_normal.png
+  - type: 1
+    originalUri: Assets\Prefabs\luxury_dinning_table_set\textures\assise_tissu_baseColor.png
+    assetPath: Assets\Prefabs\luxury_dinning_table_set\textures\assise_tissu_baseColor.png
+  - type: 1
+    originalUri: Assets\Prefabs\luxury_dinning_table_set\textures\assise_tissu_metallicRoughness.png
+    assetPath: Assets\Prefabs\luxury_dinning_table_set\textures\assise_tissu_metallicRoughness.png
+  - type: 1
+    originalUri: Assets\Prefabs\luxury_dinning_table_set\textures\assise_tissu_normal.png
+    assetPath: Assets\Prefabs\luxury_dinning_table_set\textures\assise_tissu_normal.png
+  - type: 1
+    originalUri: Assets\Prefabs\luxury_dinning_table_set\textures\vase_silver_baseColor.png
+    assetPath: Assets\Prefabs\luxury_dinning_table_set\textures\vase_silver_baseColor.png
+  - type: 1
+    originalUri: Assets\Prefabs\luxury_dinning_table_set\textures\vase_silver_metallicRoughness.png
+    assetPath: Assets\Prefabs\luxury_dinning_table_set\textures\vase_silver_metallicRoughness.png
+  - type: 1
+    originalUri: Assets\Prefabs\luxury_dinning_table_set\textures\vase_silver_normal.png
+    assetPath: Assets\Prefabs\luxury_dinning_table_set\textures\vase_silver_normal.png
+  - type: 1
+    originalUri: Assets\Prefabs\luxury_dinning_table_set\textures\chandelier_silver_baseColor.png
+    assetPath: Assets\Prefabs\luxury_dinning_table_set\textures\chandelier_silver_baseColor.png
+  - type: 1
+    originalUri: Assets\Prefabs\luxury_dinning_table_set\textures\chandelier_silver_metallicRoughness.png
+    assetPath: Assets\Prefabs\luxury_dinning_table_set\textures\chandelier_silver_metallicRoughness.png
+  - type: 1
+    originalUri: Assets\Prefabs\luxury_dinning_table_set\textures\chandelier_silver_normal.png
+    assetPath: Assets\Prefabs\luxury_dinning_table_set\textures\chandelier_silver_normal.png
+  - type: 1
+    originalUri: Assets\Prefabs\luxury_dinning_table_set\textures\chandelier_glass_baseColor.png
+    assetPath: Assets\Prefabs\luxury_dinning_table_set\textures\chandelier_glass_baseColor.png
+  - type: 1
+    originalUri: Assets\Prefabs\luxury_dinning_table_set\textures\chandelier_glass_metallicRoughness.png
+    assetPath: Assets\Prefabs\luxury_dinning_table_set\textures\chandelier_glass_metallicRoughness.png
+  - type: 1
+    originalUri: Assets\Prefabs\luxury_dinning_table_set\textures\chandelier_glass_emissive.png
+    assetPath: Assets\Prefabs\luxury_dinning_table_set\textures\chandelier_glass_emissive.png
+  - type: 1
+    originalUri: Assets\Prefabs\luxury_dinning_table_set\textures\chandelier_glass_normal.png
+    assetPath: Assets\Prefabs\luxury_dinning_table_set\textures\chandelier_glass_normal.png
+  - type: 1
+    originalUri: Assets\Prefabs\luxury_dinning_table_set\textures\candle_wax_baseColor.png
+    assetPath: Assets\Prefabs\luxury_dinning_table_set\textures\candle_wax_baseColor.png
+  - type: 1
+    originalUri: Assets\Prefabs\luxury_dinning_table_set\textures\candle_wax_metallicRoughness.png
+    assetPath: Assets\Prefabs\luxury_dinning_table_set\textures\candle_wax_metallicRoughness.png
+  - type: 1
+    originalUri: Assets\Prefabs\luxury_dinning_table_set\textures\candle_wax_emissive.png
+    assetPath: Assets\Prefabs\luxury_dinning_table_set\textures\candle_wax_emissive.png
+  - type: 1
+    originalUri: Assets\Prefabs\luxury_dinning_table_set\textures\candle_wax_normal.png
+    assetPath: Assets\Prefabs\luxury_dinning_table_set\textures\candle_wax_normal.png
+  - type: 1
+    originalUri: Assets\Prefabs\luxury_dinning_table_set\textures\candle_meche_baseColor.png
+    assetPath: Assets\Prefabs\luxury_dinning_table_set\textures\candle_meche_baseColor.png
+  - type: 1
+    originalUri: Assets\Prefabs\luxury_dinning_table_set\textures\candle_meche_metallicRoughness.png
+    assetPath: Assets\Prefabs\luxury_dinning_table_set\textures\candle_meche_metallicRoughness.png
+  - type: 1
+    originalUri: Assets\Prefabs\luxury_dinning_table_set\textures\candle_meche_normal.png
+    assetPath: Assets\Prefabs\luxury_dinning_table_set\textures\candle_meche_normal.png
+  reportItems: []
