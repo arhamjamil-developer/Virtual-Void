@@ -119,9 +119,17 @@ public partial class ParkGames
             else
             {
                 Line(-3,lobbyHint.Length > 0 ? lobbyHint : "Enter the host's six-character code",16,Color.white);
-                codeStyle ??= new GUIStyle(GUI.skin.textField) {
-                    alignment=TextAnchor.MiddleCenter, font=display, fontSize=30
-                };
+                if(codeStyle==null){
+                    codeStyle = new GUIStyle(GUI.skin.textField) {
+                        alignment=TextAnchor.MiddleCenter, font=display, fontSize=30
+                    };
+                    foreach(var state in new[]{codeStyle.normal,codeStyle.focused,codeStyle.hover,codeStyle.active}){
+                        state.background=null;
+                        state.textColor=Color.white;
+                    }
+                }
+                Round(new Rect(x-166,y+38,332,58),pool,13);
+                Round(new Rect(x-164,y+40,328,54),ink,11);
                 GUI.SetNextControlName("RoomCode");
                 invite = GUI.TextField(new Rect(x-163,y+40,326,54),invite,12,codeStyle).ToUpperInvariant();
                 if (focusCode && Event.current.type == EventType.Repaint)

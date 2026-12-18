@@ -111,16 +111,16 @@ public partial class ParkGames
         var old=GUI.matrix;
         float s=Mathf.Min(Screen.width/1220f,Screen.height/800f);
         GUI.matrix=Matrix4x4.Scale(V(s,s,1));
-        var panel=new Rect(22,21,264,89);
-        Panel(panel);
+        Panel(new Rect(20,19,258,99));
         for(int j=0;j<2;j++){
             float ratio=j==0?(Fighting?MyHP*.01f:healthMeter.normalizedValue):energyMeter.normalizedValue;
-            float y=32+35*j;
-            Type(new Rect(36,y,201,19),j==0?"HEALTH":"STAMINA",13,Color.white,narrow,TextAnchor.MiddleLeft);
-            Type(new Rect(218,y,54,19),Mathf.RoundToInt(ratio*100).ToString(),14,Color.white,narrow,TextAnchor.MiddleRight);
-            Bar(new Rect(36,y+22,236,6),new Color(.16f,.22f,.31f));
-            Bar(new Rect(36,y+22,236*ratio,6),j==0?new Color(1,.34f,.32f):mint);
-            for(int k=1;k<10;k++)Bar(new Rect(36+k*23.6f,y+22,2,6),ink);
+            float y=28+42*j;
+            Color tint=j==0?new Color(1,.38f,.32f):mint;
+            Round(new Rect(36,y+7,10,10),tint);
+            Type(new Rect(53,y,160,24),j==0?"Health":"Stamina",17,Color.white,display,TextAnchor.MiddleLeft);
+            Type(new Rect(204,y,58,24),Mathf.RoundToInt(ratio*100)+"%",16,tint,display,TextAnchor.MiddleRight);
+            Round(new Rect(36,y+26,226,9),ink);
+            Round(new Rect(36,y+26,226*ratio,9),tint);
         }
         GUI.matrix=old;
     }

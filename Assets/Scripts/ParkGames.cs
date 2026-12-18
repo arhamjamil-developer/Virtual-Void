@@ -161,6 +161,7 @@ var rig=new Dictionary<string,Transform>();
  if(mode==Mode.Duel){
  round=id-2;
  seated=Person(0,spots[id]+V(0,0,-.71f),180);
+ new OutfitRig(seated,playerRig).Wear(savedLook);
  Pose(seated,false,0);Bone(seated,"Head").localScale=Vector3.one*.001f;
  return;
  }
@@ -169,6 +170,7 @@ var rig=new Dictionary<string,Transform>();
  cycles[i]=Instantiate(bike);
  temp.Add(cycles[i].gameObject);
  riders[i]=Person(i,Course(0),90);
+ if(i==0)new OutfitRig(riders[i],playerRig).Wear(savedLook);
  }
  bike.gameObject.SetActive(false);
  }

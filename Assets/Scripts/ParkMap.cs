@@ -27,7 +27,7 @@ public sealed class ParkMap : MonoBehaviour
     // approach outside the closed building shells, at the interaction point.
     void Path(Vector3 from,Vector3 to,int goal){
         routeCount=0;Add(from);
-        
+
         if(goal>=0 && from.z>=-17 && from.z<55 && Mathf.Abs(from.x-47)<30){
             if(to.z<0){
                 float turn=goal==4?-5:-14;
@@ -63,7 +63,7 @@ public sealed class ParkMap : MonoBehaviour
     public void Setup(ParkGames owner,Vector3[] locations)
     {
         game=owner;
-        mapFont=Resources.Load<Font>("VirtualVibes/Type/Kenney Future Narrow");
+        mapFont=Resources.Load<Font>("Art/UI/Fonts/SpaceGrotesk/SpaceGrotesk-Bold");
         icons=Resources.Load<Texture2D>("ParkMap/Icons");
         pins=new[]{owner.player.position,locations[0],locations[1],locations[3],locations[5],locations[6],locations[7],locations[10],GameObject.Find("Fountain")?.transform.position??new Vector3(71,0,14.63f)};
         selected=-1;
@@ -76,7 +76,7 @@ public sealed class ParkMap : MonoBehaviour
         if(terrain){
             var d=terrain.terrainData;
             int size=d.alphamapResolution;
-            
+
             // Sample the terrain paint at the map resolution via the terrain basemap layers.
             var layers=d.terrainLayers;
             var colors=new Color[layers.Length];
@@ -164,7 +164,7 @@ public sealed class ParkMap : MonoBehaviour
         center=p;
         for(int y=0;y<N;y++)for(int x=0;x<N;x++){
             int u=x-N/2,v=y-N/2;
-            
+
             int i=Mathf.FloorToInt((p.x+5+u*2*Radius/N)*4),j=Mathf.FloorToInt((p.z+75+v*2*Radius/N)*4);
             disc[y*N+x]=(uint)i<W&&(uint)j<H?survey[j*W+i]:sea;
         }
@@ -247,16 +247,15 @@ public sealed class ParkMap : MonoBehaviour
         }else if(expanded){
             Fill(new Rect(0,0,width,height),new Color(0,.04f,.1f,.78f));
             var p=new Vector2(width/2-375,height/2-H/2);
-            Fill(new Rect(p.x-6,p.y-6,762,H+12),gold);
-            Fill(new Rect(p.x-3,p.y-3,756,H+6),navy);
+            ParkGames.Panel(new Rect(p.x-13,p.y-13,776,H+26));
             GUI.DrawTexture(new Rect(p.x,p.y,W,H),atlas);
             Vector2 Plot(Vector3 v)=>p+new Vector2((v.x+5)*4,(105-v.z)*4);
             if(new Rect(p.x,p.y,W,H).Contains(Plot(origin)))Trail(Plot(origin),4,900);
-            label.fontSize=23;GUI.Label(new Rect(p.x+440,p.y+14,306,50),"MAIN PARK",label);
-            label.fontSize=16;
+            label.fontSize=28;GUI.Label(new Rect(p.x+440,p.y+14,306,50),"MAIN PARK",label);
+            label.fontSize=18;
             for(int i=0;i<9;i++){
                 float y=p.y+84+i*53;
-                if(i==pick)Fill(new Rect(p.x+450,y-2,290,47),new Color(.12f,.39f,.4f));
+                ParkGames.Round(new Rect(p.x+450,y-2,290,47),i==pick?new Color(.07f,.38f,.44f):new Color(.055f,.18f,.29f),12);
                 Badge(i,new Vector2(p.x+477,y+21),38);
                 label.alignment=TextAnchor.MiddleLeft;
                 GUI.Label(new Rect(p.x+510,y,235,42),(i+1)+"   "+names[i],label);
@@ -284,8 +283,7 @@ public sealed class ParkMap : MonoBehaviour
             GUI.Label(new Rect(p.x+440,p.y+649,310,36),"White arrow   /   You",label);
         }else{
             var c=new Vector2(116,height-148);
-            Fill(Square(c,208),navy);
-            Fill(new Rect(12,c.y-104,208,3),new Color(.17f,.96f,.78f));
+            ParkGames.Panel(new Rect(12,c.y-104,208,236));
             GUI.DrawTexture(Square(c,194),mini);
             float unit=97/Radius;
             Trail(c,unit,77);
@@ -301,9 +299,9 @@ public sealed class ParkMap : MonoBehaviour
             if(game.PartnerPosition is Vector3 partner)
                 PartnerDot(c+Vector2.ClampMagnitude(Delta(partner,origin)*unit,78));
             Arrow(c,actor.eulerAngles.y);
-            Fill(new Rect(12,height-51,208,34),navy);
+
             GUI.Label(new Rect(13,height-49,206,34),game.InRoom?title+"   /   B to exit":title.Length>0?title+"   "+Mathf.RoundToInt(distance)+" m":"TAB   Park map",label);
-            Fill(new Rect(12,c.y-130,99,26),navy);
+            ParkGames.Round(new Rect(12,c.y-133,99,28),navy,11);
             GUI.Label(new Rect(12,c.y-130,99,26),"N    /    TAB",label);
         }
         GUI.matrix=prior;
